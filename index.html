@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  .zoom-container {
+    width: 300px;
+    overflow: hidden;
+  }
+
+  .zoom-container img {
+    width: 100%;
+    transition: transform 0.4s ease;
+  }
+
+  .zoom-container:hover img {
+    transform: scale(1.2);
+  }
+</style>
+</head>
+
+<body>
+  <div class="zoom-container">
+    <img src="https://i-giadinh.vnecdn.net/2024/01/18/Thnhphm11-1705554357-5916-1705554715.jpg">
+  </div>
+</body>
+</html>
